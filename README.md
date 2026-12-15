@@ -185,7 +185,7 @@ Each call to the GenAI service is also recorded in REDCap's own GenAI usage log,
 
 ## Limitations
 
-- The module relies on REDCap's internal AI classes to use the configured GenAI service. These are not part of the documented External Module Framework, so a future REDCap release could break the module until it is updated.
+- The module relies on REDCap's internal AI classes to use the configured GenAI service. These are not part of the documented External Module Framework, so a future REDCap release could break the module until it is updated. REDCap 17.6 replaced these classes, and the module supports both the old and the new ones.
 - On the Dynamic SQL editor, the assistant is added by wrapping REDCap's own logic editor, which core also uses for SQL fields. If a future REDCap version changes this editor, the assistant may not appear. The editor itself will continue to work normally.
 - The checks catch invalid tables and columns, but not every mistake. A query can pass and still return the wrong rows. Columns written without a table or alias are only flagged as warnings, because the SQL parser can't always tell them apart from keywords.
 - On the Database Query Tool, the assistant can't know which project's data table (`redcap_data`, `redcap_data2`, …) a query should read. It says so in its explanation when it matters.
