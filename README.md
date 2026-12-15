@@ -219,3 +219,4 @@ The concept and requirements for this module were developed by Aidan Wilson. The
 | Version | Description |
 | --- | --- |
 | 1.0.0 | Initial release. |
+| 1.0.1 | Use REDCap's new AI classes from 17.6 onwards, keeping the previous ones for earlier versions. |
